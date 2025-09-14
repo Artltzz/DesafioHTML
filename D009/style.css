@@ -1,0 +1,12 @@
+body {
+    text-align: center;
+    background-color: black;
+    color: white;
+    margin: 0 auto;
+    width: 560px;
+}
+
+a {
+  color: #fff;
+  text-decoration: none;
+}
